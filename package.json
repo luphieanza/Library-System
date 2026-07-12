@@ -5,13 +5,27 @@
   "type": "module",
   "scripts": {
     "start": "npx tsx main.ts",
+    "dev:server": "npx tsx src/server.ts",
+    "build:gui": "esbuild src/renderer.ts --bundle --outfile=public/dist/renderer.js && esbuild electron/main.ts --bundle --platform=node --external:electron --outfile=dist/main.cjs && esbuild electron/preload.ts --bundle --platform=node --external:electron --outfile=dist/preload.cjs",
+    "start:gui": "npm run build:gui && electron dist/main.cjs",
     "test": "npx vitest run",
     "test:watch": "npx vitest"
   },
   "devDependencies": {
+    "@picocss/pico": "^2.1.1",
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6",
     "@types/node": "^22.0.0",
+    "electron": "^43.1.0",
+    "esbuild": "^0.28.1",
     "tsx": "^4.0.0",
     "typescript": "^5.0.0",
     "vitest": "^2.0.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "cors": "^2.8.6",
+    "express": "^5.2.1"
   }
 }

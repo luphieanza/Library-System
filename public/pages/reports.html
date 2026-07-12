@@ -1,0 +1,61 @@
+<section>
+  <header>
+    <hgroup>
+      <h2>Laporan Denda Perpustakaan</h2>
+      <p>Lihat dan export data pembayaran denda</p>
+    </hgroup>
+  </header>
+
+  <!-- Filter -->
+  <div class="grid">
+    <label>
+      Dari Tanggal
+      <input type="date" id="report-start-date" />
+    </label>
+    <label>
+      Sampai Tanggal
+      <input type="date" id="report-end-date" />
+    </label>
+    <label>
+      &nbsp;
+      <button id="btn-filter-report">Filter</button>
+    </label>
+  </div>
+
+  <!-- Summary Cards -->
+  <div class="grid">
+    <article>
+      <header>Total Denda (Revenue)</header>
+      <p id="report-total-revenue" style="font-size: 1.5rem; font-weight: bold; color: var(--pico-color-green-500);">Rp 0</p>
+    </article>
+    <article>
+      <header>Jumlah Pengembalian Berdenda</header>
+      <p id="report-trx-count" style="font-size: 1.5rem; font-weight: bold;">0</p>
+    </article>
+  </div>
+
+  <!-- Transaction Table -->
+  <article>
+    <header>
+      Detail Pengembalian
+      <button id="btn-export-csv" class="outline" style="float: right; font-size: 0.85rem; padding: 0.2rem 0.5rem;">
+        Export CSV
+      </button>
+    </header>
+    <table role="grid">
+      <thead>
+        <tr>
+          <th>Loan ID</th>
+          <th>Member ID</th>
+          <th>Item ID</th>
+          <th>Tgl Pinjam</th>
+          <th>Tgl Kembali</th>
+          <th>Metode</th>
+          <th>Denda</th>
+        </tr>
+      </thead>
+      <tbody id="report-table-body">
+      </tbody>
+    </table>
+  </article>
+</section>

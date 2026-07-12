@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Library System</title>
+  <link rel="stylesheet" href="../node_modules/@picocss/pico/css/pico.min.css">
+  <link rel="stylesheet" href="./styles/app.css">
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar">
+      <header>
+        <h3>Library System</h3>
+      </header>
+      <ul>
+        <li><a href="#" data-page="dashboard" class="active">Dashboard</a></li>
+        <li><a href="#" data-page="items">Manajemen Item</a></li>
+        <!-- Placeholder untuk modul yang lain -->
+        <li><a href="#" data-page="members">Anggota</a></li>
+        <li><a href="#" data-page="loans">Peminjaman</a></li>
+        <li><a href="#" data-page="reports">Laporan Denda</a></li>
+      </ul>
+      <footer>
+        <small id="user-info">Pustakawan: -</small>
+        <br />
+        <a href="#" id="btn-logout">Logout</a>
+      </footer>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="content" id="main-content">
+      <!-- Konten halaman di-render secara dinamis di sini -->
+    </main>
+  </div>
+
+  <script src="./dist/renderer.js"></script>
+</body>
+</html>

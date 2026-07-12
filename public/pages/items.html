@@ -1,0 +1,87 @@
+<section>
+  <header>
+    <hgroup>
+      <h2>Manajemen Item</h2>
+      <p>Kelola katalog buku, majalah, dan materi digital Perpustakaan</p>
+    </hgroup>
+  </header>
+
+  <!-- Search & Filter -->
+  <div class="search-bar">
+    <input type="search" id="item-search" placeholder="Cari item (judul/ID)..." />
+  </div>
+
+  <!-- Item Form (Add/Edit) -->
+  <details id="item-form-container">
+    <summary role="button" class="outline">Tambah Item Baru</summary>
+    <form id="item-form">
+      <div class="grid">
+        <label>
+          ID Item *
+          <input type="text" name="itemId" required placeholder="Contoh: BK-001" />
+        </label>
+        <label>
+          Tipe *
+          <select name="type" required id="type-select">
+            <option value="book">Buku</option>
+            <option value="magazine">Majalah</option>
+            <option value="digital">Digital Book</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="grid">
+        <label>
+          Judul *
+          <input type="text" name="title" required placeholder="Judul Item" />
+        </label>
+        <label>
+          Tahun *
+          <input type="number" name="year" required min="1800" max="2100" placeholder="2024" />
+        </label>
+      </div>
+
+      <div class="grid">
+        <label>
+          Author / Issue
+          <input type="text" name="author_or_issue" placeholder="Penulis atau edisi majalah" />
+        </label>
+        <label>
+          Publisher / URL
+          <input type="text" name="publisher_or_url" placeholder="Penerbit atau URL" />
+        </label>
+      </div>
+
+      <label>
+        Stok (Tersedia)
+        <input type="number" name="available_copies" min="0" placeholder="0" />
+      </label>
+
+      <div class="grid">
+        <button type="submit">Simpan</button>
+        <button type="reset" class="outline">Reset</button>
+      </div>
+    </form>
+  </details>
+
+  <!-- Error/Success Message -->
+  <div id="item-message" role="alert" style="display: none;"></div>
+
+  <!-- Item Table -->
+  <figure>
+    <table role="grid">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Tipe</th>
+          <th>Judul</th>
+          <th>Stok</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="item-table-body">
+        <!-- Rows di-render oleh ItemView -->
+      </tbody>
+    </table>
+  </figure>
+</section>

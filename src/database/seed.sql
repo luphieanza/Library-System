@@ -1,0 +1,2 @@
+-- Seed data akan diinsert dari main.ts, karena main.ts memiliki alur setup.
+-- File ini dibiarkan kosong namun tetap dieksekusi oleh connection.ts.

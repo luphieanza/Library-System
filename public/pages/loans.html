@@ -1,0 +1,50 @@
+<section>
+  <header>
+    <hgroup>
+      <h2>Manajemen Peminjaman</h2>
+      <p>Lakukan pinjaman dan pengembalian buku</p>
+    </hgroup>
+  </header>
+
+  <!-- Loan Form -->
+  <details open>
+    <summary role="button" class="outline">Pinjam Buku</summary>
+    <form id="loan-form">
+      <div class="grid">
+        <label>
+          Member ID *
+          <input type="text" name="memberId" required placeholder="MB-001" />
+        </label>
+        <label>
+          Item ID *
+          <input type="text" name="itemId" required placeholder="BK-001" />
+        </label>
+      </div>
+      <div class="grid">
+        <button type="submit">Pinjam</button>
+      </div>
+    </form>
+  </details>
+
+  <!-- Error/Success Message -->
+  <div id="loan-message" role="alert" style="display: none;"></div>
+
+  <!-- Loan Table -->
+  <figure style="margin-top: 2rem;">
+    <table role="grid">
+      <thead>
+        <tr>
+          <th>Loan ID</th>
+          <th>Member ID</th>
+          <th>Item ID</th>
+          <th>Tgl Pinjam</th>
+          <th>Status</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="loan-table-body">
+        <!-- Rows di-render oleh LoanView -->
+      </tbody>
+    </table>
+  </figure>
+</section>

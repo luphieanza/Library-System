@@ -1,0 +1,59 @@
+<section>
+  <header>
+    <hgroup>
+      <h2>Loyalty Program & Top Customers</h2>
+      <p>Manajemen member dan peringkat top pelanggan</p>
+    </hgroup>
+  </header>
+
+  <!-- Register Form -->
+  <details open>
+    <summary role="button" class="outline">Tambah Member Baru</summary>
+    <form id="member-form">
+      <div class="grid">
+        <label>
+          Member ID *
+          <input type="text" name="id" required placeholder="MB-001" />
+        </label>
+        <label>
+          Nama *
+          <input type="text" name="name" required minlength="3" placeholder="Budi" />
+        </label>
+      </div>
+      <div class="grid">
+        <label>
+          No HP *
+          <input type="tel" name="phone" required pattern="[0-9]{10,13}" placeholder="081234567890" />
+        </label>
+        <label>
+          Email
+          <input type="email" name="email" placeholder="budi@example.com" />
+        </label>
+      </div>
+      <button type="submit">Daftar Member</button>
+    </form>
+  </details>
+
+  <!-- Error/Success Message -->
+  <div id="member-message" role="alert" style="display: none; margin-bottom: 1rem;"></div>
+
+  <!-- Top Customers Table -->
+  <article style="margin-top: 2rem;">
+    <header>🏆 Top 10 Customers</header>
+    <table role="grid">
+      <thead>
+        <tr>
+          <th>Peringkat</th>
+          <th>Nama</th>
+          <th>No HP</th>
+          <th>Tier</th>
+          <th>Total Denda Dibayar</th>
+          <th>Saldo Poin</th>
+        </tr>
+      </thead>
+      <tbody id="member-table-body">
+        <!-- Rows di-render oleh MemberView -->
+      </tbody>
+    </table>
+  </article>
+</section>

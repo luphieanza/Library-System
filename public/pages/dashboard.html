@@ -1,0 +1,47 @@
+<section>
+  <header>
+    <hgroup>
+      <h2>Dashboard</h2>
+      <p>Ringkasan aktivitas Perpustakaan hari ini</p>
+    </hgroup>
+  </header>
+
+  <!-- Metrics Cards -->
+  <div class="grid">
+    <article>
+      <header>Total Item Katalog</header>
+      <p id="total-items" style="font-size: 1.5rem; font-weight: bold;">
+        0
+      </p>
+    </article>
+    <article>
+      <header>Total Peminjaman Aktif</header>
+      <p id="active-loans" style="font-size: 1.5rem; font-weight: bold;">
+        0
+      </p>
+    </article>
+    <article>
+      <header>Peminjaman Overdue</header>
+      <p id="overdue-loans" style="font-size: 1.5rem; font-weight: bold; color: var(--pico-color-red-500);">
+        0
+      </p>
+    </article>
+  </div>
+
+  <!-- Low Stock Alert -->
+  <article>
+    <header>Item Perlu Restock / Kosong</header>
+    <table role="grid">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Judul</th>
+          <th>Stok Sisa</th>
+        </tr>
+      </thead>
+      <tbody id="low-stock-table">
+        <!-- Rows di-render oleh DashboardView -->
+      </tbody>
+    </table>
+  </article>
+</section>
